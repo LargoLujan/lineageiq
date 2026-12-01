@@ -26,7 +26,7 @@
 # backend/scripts/lineage_web/paths.py's REPO_ROOT expects at runtime
 # (four directories up from lineage_web/paths.py -- /app here):
 #   docker build -f Dockerfile.render -t lineageiq-viewer .
-FROM python:3.12-slim-bookworm
+FROM python:3.15-slim-bookworm
 
 WORKDIR /app
 
